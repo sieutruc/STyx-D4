@@ -1,0 +1,47 @@
+# --- secrets (never commit) ---
+*.key
+*.pem
+*.pfx
+.env
+.env.*
+server.json
+*_private*
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- node / frontend ---
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# --- build artifacts ---
+build/
+dist/
+dist_fast/
+dist_paid/
+*.exe
+*.dll
+*.pyd
+*.spec.bak
+
+# --- runtime output ---
+logs/
+dumps/
+*.log
+*.log.enc
+*.zip
+
+# --- os / editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
