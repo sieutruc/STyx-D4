@@ -15,6 +15,8 @@
 [Read the Tutorial](https://github.com/sieutruc/STyx-D4/blob/main/STyx_User_Tutorial.pdf) ·
 [Join Discord](https://discord.gg/QpyEkvspt)
 
+The full source code will be considered to be published soon !
+
 </div>
 
 ---
